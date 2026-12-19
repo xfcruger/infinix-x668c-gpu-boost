@@ -1,0 +1,6 @@
+id=infinix_x668c_gpu_boost
+name=Infinix Hot 12 Pro (X668C) GPU Boost
+version=v1.0
+versionCode=280001
+author=xfcruger
+description=Enable vendor GPU boost (ro.vendor.gpu.boost=1) on Infinix Hot 12 Pro (X668C). For Magisk 26.4+.
